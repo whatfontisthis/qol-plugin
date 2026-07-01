@@ -1,0 +1,18 @@
+{
+  "name": "qol",
+  "metadata": {
+    "description": "Quiet Operators Lab plugins for Claude Code — branded document authoring and rendering."
+  },
+  "owner": {
+    "name": "Woobin Lee",
+    "email": "woobina@gmail.com",
+    "url": "https://github.com/whatfontisthis"
+  },
+  "plugins": [
+    {
+      "name": "qol-plugin",
+      "source": ".",
+      "description": "Author and render Quiet Operators Lab branded documents (HTML report in the QOL house style rendered to a print-ready PDF)."
+    }
+  ]
+}

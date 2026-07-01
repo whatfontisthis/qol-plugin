@@ -1,0 +1,14 @@
+{
+  "name": "qol-plugin",
+  "description": "Quiet Operators Lab tools for Claude Code. Author documents in the QOL house style (Pretendard, monochrome editorial design, classic title page, data tables, callout and stat cards, inline SVG diagrams, APA references) and render them to print-ready PDFs with proper margins and a black-lined, center-page-numbered footer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Woobin Lee",
+    "email": "woobina@gmail.com",
+    "url": "https://quietoperatorslab.com"
+  },
+  "homepage": "https://quietoperatorslab.com",
+  "repository": "https://github.com/whatfontisthis/qol-plugin",
+  "license": "MIT",
+  "keywords": ["quiet-operators-lab", "branding", "pdf", "report", "document", "pretendard", "whitepaper"]
+}
